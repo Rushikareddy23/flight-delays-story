@@ -1,0 +1,106 @@
+airport,key,category,reason,note,reference_group,condition_group,reference_rate,condition_rate,reference_n,condition_n
+All hubs,thunderstorm,Weather,Thunderstorm at departure,vs no weather reported,no weather reported,thunderstorm,0.2267758859810054,0.6521080072626722,5440918,60033
+All hubs,snow,Weather,Snow or ice at departure,vs no weather reported,no weather reported,snow or ice,0.2267758859810054,0.4248864204129533,5440918,86063
+All hubs,rain,Weather,Rain at departure,vs no weather reported,no weather reported,rain,0.2267758859810054,0.30053854654052653,5440918,243433
+All hubs,hangover,Weather,Storm earlier in the day,clear now · 2–9 p.m. departures,no storm in prior 8 h,storm 2–8 h earlier,0.274739012327017,0.6356202713899567,2474159,73621
+All hubs,dest_storm,Weather,Storm at the destination hub,clear at the departure hub,destination clear,thunderstorm at destination,0.22703534364860153,0.5182571340902117,298328,3259
+All hubs,wind,Weather,"Strong wind, nothing falling",clear sky,wind up to 10 mph,wind 30+ mph,0.21275660036738672,0.3932390727050886,3033316,13933
+All hubs,fog,Weather,"Dense fog, nothing falling","no rain, snow or storm",visibility 10 miles,visibility under 1 mile,0.2274771713157417,0.25372757139246904,5215697,23742
+All hubs,swap,Not weather,Aircraft swap,plane still scheduled to be flying elsewhere,normal rotation,swapped-in plane,0.19583101760092847,0.9260244654322685,3915248,101858
+All hubs,tight_late,Not weather,Late plane + tight turnaround,inbound 15+ min late,90+ min on the ground,under 40 min on the ground,0.34421159578862753,0.926997542149972,179134,23191
+All hubs,diverted,Not weather,Plane's previous flight diverted,landed somewhere else first,previous flight not diverted,previous flight diverted,0.2138408106215945,0.8110097144539299,4013710,3397
+All hubs,inbound,Not weather,Plane's previous flight late,arrival delay of the inbound flight,under 15 min late,30+ min late,0.13997491018550082,0.7221643365524677,3382249,385818
+All hubs,tight,Not weather,Tight turnaround,scheduled ground time,60–90 min,under 40 min,0.1630035692010726,0.48147589970118226,1757256,192425
+All hubs,air_else,Not weather,Airline struggling at its other hubs,"same airline, same day",under 10% late elsewhere,over 50% late elsewhere,0.1194772938881029,0.37777848414532805,798001,220219
+All hubs,problem_plane,Not weather,Problem plane,this aircraft's record last month,late under 10% last month,late over 50% last month,0.14621080146592033,0.33763874574587194,603307,134869
+All hubs,after_cancel,Not weather,Morning after mass cancellations,"5–9 a.m., same hub",under 1% cancelled the day before,10%+ cancelled the day before,0.10607361279964363,0.27718680959004993,862024,24442
+All hubs,busy,Not weather,Heaviest schedule days,within each hub,lightest fifth of days,busiest fifth of days,0.18086176481627445,0.2534677848315499,799290,1158088
+All hubs,xmas,Not weather,Christmas to New Year,Dec 20 – Jan 3,ordinary days,Dec 20 – Jan 3,0.20843923176796403,0.26558093744264044,4660519,179787
+All hubs,sunday,Not weather,Sunday,vs Tuesday,Tuesdays,Sundays,0.17869343007705957,0.23313469287725372,679734,709993
+All hubs,slot,Not weather,Crowded departure slot,"15-minute slots, within each hub",quietest fifth,busiest fifth,0.2219881897167789,0.18475214569076914,957132,994435
+All hubs,regional,Not weather,Regional partner airline,"e.g. Endeavor, Envoy, SkyWest",mainline airlines,regional partners,0.2286714386519675,0.15903076867639387,3592495,1276558
+All hubs,tg_wed,Not weather,Wednesday before Thanksgiving,vs ordinary days,ordinary days,Wednesday before Thanksgiving,0.20843923176796403,0.13447020760312753,4660519,14836
+ORD,thunderstorm,Weather,Thunderstorm at departure,vs no weather reported,no weather reported,thunderstorm,0.21338682282656243,0.6957330302717223,1268785,9679
+ORD,snow,Weather,Snow or ice at departure,vs no weather reported,no weather reported,snow or ice,0.21338682282656243,0.3999466576146255,1268785,41243
+ORD,rain,Weather,Rain at departure,vs no weather reported,no weather reported,rain,0.21338682282656243,0.2822567076090755,1268785,77263
+ORD,hangover,Weather,Storm earlier in the day,clear now · 2–9 p.m. departures,no storm in prior 8 h,storm 2–8 h earlier,0.2604956760388705,0.6980743323559712,598294,12619
+ORD,dest_storm,Weather,Storm at the destination hub,clear at the departure hub,destination clear,thunderstorm at destination,0.22195527876949508,0.4956140350877193,74506,912
+ORD,wind,Weather,"Strong wind, nothing falling",clear sky,wind up to 10 mph,wind 30+ mph,0.19995255796823255,0.4272300469483568,640782,852
+ORD,fog,Weather,"Dense fog, nothing falling","no rain, snow or storm",visibility 10 miles,visibility under 1 mile,0.2127675524189795,0.2525416836112241,1213921,2459
+ORD,swap,Not weather,Aircraft swap,plane still scheduled to be flying elsewhere,normal rotation,swapped-in plane,0.17716159547658167,0.9358582773365913,889239,29466
+ORD,tight_late,Not weather,Late plane + tight turnaround,inbound 15+ min late,90+ min on the ground,under 40 min on the ground,0.33347140664213837,0.9175,41041,5200
+ORD,diverted,Not weather,Plane's previous flight diverted,landed somewhere else first,previous flight not diverted,previous flight diverted,0.20103678980769607,0.8217967599410898,918026,679
+ORD,inbound,Not weather,Plane's previous flight late,arrival delay of the inbound flight,under 15 min late,30+ min late,0.12738989377086596,0.7104243003557963,764103,94155
+ORD,tight,Not weather,Tight turnaround,scheduled ground time,60–90 min,under 40 min,0.15803270256100818,0.4437509288155744,404372,40374
+ORD,air_else,Not weather,Airline struggling at its other hubs,"same airline, same day",under 10% late elsewhere,over 50% late elsewhere,0.11809504805613755,0.3507035970639523,210483,49318
+ORD,problem_plane,Not weather,Problem plane,this aircraft's record last month,late under 10% last month,late over 50% last month,0.14121363983004684,0.32405963749756383,137685,20524
+ORD,after_cancel,Not weather,Morning after mass cancellations,"5–9 a.m., same hub",under 1% cancelled the day before,10%+ cancelled the day before,0.10295467953637126,0.24558463323449786,225439,7757
+ORD,busy,Not weather,Heaviest schedule days,within each hub,lightest fifth of days,busiest fifth of days,0.15466698567455214,0.24687241927668083,167185,293038
+ORD,xmas,Not weather,Christmas to New Year,Dec 20 – Jan 3,ordinary days,Dec 20 – Jan 3,0.19607935902752074,0.2243521476748314,1077987,33804
+ORD,sunday,Not weather,Sunday,vs Tuesday,Tuesdays,Sundays,0.16693188555025118,0.21668497391217514,160245,160228
+ORD,slot,Not weather,Crowded departure slot,"15-minute slots, within each hub",quietest fifth,busiest fifth,0.20683585019561943,0.18363784271046324,217003,227415
+ORD,regional,Not weather,Regional partner airline,"e.g. Endeavor, Envoy, SkyWest",mainline airlines,regional partners,0.2149917021230908,0.17124417107217874,651974,465137
+ORD,tg_wed,Not weather,Wednesday before Thanksgiving,vs ordinary days,ordinary days,Wednesday before Thanksgiving,0.19607935902752074,0.10489741892786235,1077987,3022
+ATL,thunderstorm,Weather,Thunderstorm at departure,vs no weather reported,no weather reported,thunderstorm,0.1972595519686774,0.5847969391047804,1434364,21693
+ATL,snow,Weather,Snow or ice at departure,vs no weather reported,no weather reported,snow or ice,0.1972595519686774,0.3608156028368794,1434364,1128
+ATL,rain,Weather,Rain at departure,vs no weather reported,no weather reported,rain,0.1972595519686774,0.2631319620895205,1434364,103507
+ATL,hangover,Weather,Storm earlier in the day,clear now · 2–9 p.m. departures,no storm in prior 8 h,storm 2–8 h earlier,0.23096485420005441,0.5324449828386836,635837,24765
+ATL,dest_storm,Weather,Storm at the destination hub,clear at the departure hub,destination clear,thunderstorm at destination,0.21600197826654394,0.5573770491803278,72791,671
+ATL,wind,Weather,"Strong wind, nothing falling",clear sky,wind up to 10 mph,wind 30+ mph,0.19095307361820835,0.3787878787878788,978277,330
+ATL,fog,Weather,"Dense fog, nothing falling","no rain, snow or storm",visibility 10 miles,visibility under 1 mile,0.19871549630212984,0.23118233739664137,1340907,11731
+ATL,swap,Not weather,Aircraft swap,plane still scheduled to be flying elsewhere,normal rotation,swapped-in plane,0.17554566579144096,0.8421090856271334,1086196,13769
+ATL,tight_late,Not weather,Late plane + tight turnaround,inbound 15+ min late,90+ min on the ground,under 40 min on the ground,0.3249134243226726,0.9040833104960263,49090,7298
+ATL,diverted,Not weather,Plane's previous flight diverted,landed somewhere else first,previous flight not diverted,previous flight diverted,0.1836455347138346,0.7657266811279827,1099504,461
+ATL,inbound,Not weather,Plane's previous flight late,arrival delay of the inbound flight,under 15 min late,30+ min late,0.1194994163476939,0.7089140668266568,957762,86672
+ATL,tight,Not weather,Tight turnaround,scheduled ground time,60–90 min,under 40 min,0.14927315267827773,0.41071458088830853,483389,60497
+ATL,air_else,Not weather,Airline struggling at its other hubs,"same airline, same day",under 10% late elsewhere,over 50% late elsewhere,0.10424689164534472,0.3928864041640561,272411,41498
+ATL,problem_plane,Not weather,Problem plane,this aircraft's record last month,late under 10% last month,late over 50% last month,0.130934410225313,0.28208196230930305,232521,23401
+ATL,after_cancel,Not weather,Morning after mass cancellations,"5–9 a.m., same hub",under 1% cancelled the day before,10%+ cancelled the day before,0.09810645075772392,0.3341182010831175,230097,4247
+ATL,busy,Not weather,Heaviest schedule days,within each hub,lightest fifth of days,busiest fifth of days,0.16147438585267382,0.21353427737773376,231337,298856
+ATL,xmas,Not weather,Christmas to New Year,Dec 20 – Jan 3,ordinary days,Dec 20 – Jan 3,0.18079485304686377,0.2475928757386669,1280136,48398
+ATL,sunday,Not weather,Sunday,vs Tuesday,Tuesdays,Sundays,0.1433781578919305,0.21663689182038695,187546,190877
+ATL,slot,Not weather,Crowded departure slot,"15-minute slots, within each hub",quietest fifth,busiest fifth,0.1928138567293777,0.1705575106501204,265344,269950
+ATL,regional,Not weather,Regional partner airline,"e.g. Endeavor, Envoy, SkyWest",mainline airlines,regional partners,0.18885242522177445,0.13174189404181263,1203024,133883
+ATL,tg_wed,Not weather,Wednesday before Thanksgiving,vs ordinary days,ordinary days,Wednesday before Thanksgiving,0.18079485304686377,0.12202753441802253,1280136,4794
+DFW,thunderstorm,Weather,Thunderstorm at departure,vs no weather reported,no weather reported,thunderstorm,0.25023777015357324,0.693600971680624,1371072,15643
+DFW,snow,Weather,Snow or ice at departure,vs no weather reported,no weather reported,snow or ice,0.25023777015357324,0.6614890198178897,1371072,1867
+DFW,rain,Weather,Rain at departure,vs no weather reported,no weather reported,rain,0.25023777015357324,0.353740480812304,1371072,40182
+DFW,hangover,Weather,Storm earlier in the day,clear now · 2–9 p.m. departures,no storm in prior 8 h,storm 2–8 h earlier,0.2974096368051321,0.6773735252331831,654387,16189
+DFW,dest_storm,Weather,Storm at the destination hub,clear at the departure hub,destination clear,thunderstorm at destination,0.24234169340580183,0.5376078914919852,76355,811
+DFW,wind,Weather,"Strong wind, nothing falling",clear sky,wind up to 10 mph,wind 30+ mph,0.23647601913971242,0.4182344428364689,640344,3455
+DFW,fog,Weather,"Dense fog, nothing falling","no rain, snow or storm",visibility 10 miles,visibility under 1 mile,0.2514236219475239,0.23260293763544426,1326546,4153
+DFW,swap,Not weather,Aircraft swap,plane still scheduled to be flying elsewhere,normal rotation,swapped-in plane,0.20882623950286755,0.9397757911167873,953951,35235
+DFW,tight_late,Not weather,Late plane + tight turnaround,inbound 15+ min late,90+ min on the ground,under 40 min on the ground,0.36435205340298943,0.9398003742981909,55128,6412
+DFW,diverted,Not weather,Plane's previous flight diverted,landed somewhere else first,previous flight not diverted,previous flight diverted,0.23442125690280727,0.7670731707317073,988366,820
+DFW,inbound,Not weather,Plane's previous flight late,arrival delay of the inbound flight,under 15 min late,30+ min late,0.15967231450923997,0.6935194014523582,813585,109064
+DFW,tight,Not weather,Tight turnaround,scheduled ground time,60–90 min,under 40 min,0.17954608926358415,0.541524327551325,458328,60302
+DFW,air_else,Not weather,Airline struggling at its other hubs,"same airline, same day",under 10% late elsewhere,over 50% late elsewhere,0.13249822763967342,0.3677750235062826,174908,58495
+DFW,problem_plane,Not weather,Problem plane,this aircraft's record last month,late under 10% last month,late over 50% last month,0.157824667169053,0.3728015337167625,119430,47988
+DFW,after_cancel,Not weather,Morning after mass cancellations,"5–9 a.m., same hub",under 1% cancelled the day before,10%+ cancelled the day before,0.12223209599384709,0.26348263254113347,192429,8752
+DFW,busy,Not weather,Heaviest schedule days,within each hub,lightest fifth of days,busiest fifth of days,0.17748651325595485,0.2993234900262604,207982,287505
+DFW,xmas,Not weather,Christmas to New Year,Dec 20 – Jan 3,ordinary days,Dec 20 – Jan 3,0.2353341710670498,0.25862899005756146,1169027,47775
+DFW,sunday,Not weather,Sunday,vs Tuesday,Tuesdays,Sundays,0.2072424876883607,0.2537870090888218,169555,178571
+DFW,slot,Not weather,Crowded departure slot,"15-minute slots, within each hub",quietest fifth,busiest fifth,0.23763390933694747,0.19247175718520224,239061,252011
+DFW,regional,Not weather,Regional partner airline,"e.g. Endeavor, Envoy, SkyWest",mainline airlines,regional partners,0.2793834368560897,0.15349900558584792,804654,420348
+DFW,tg_wed,Not weather,Wednesday before Thanksgiving,vs ordinary days,ordinary days,Wednesday before Thanksgiving,0.2353341710670498,0.16524216524216523,1169027,3861
+DEN,thunderstorm,Weather,Thunderstorm at departure,vs no weather reported,no weather reported,thunderstorm,0.2466464768708792,0.6819787985865724,1366697,13018
+DEN,snow,Weather,Snow or ice at departure,vs no weather reported,no weather reported,snow or ice,0.2466464768708792,0.44064554692169755,1366697,41825
+DEN,rain,Weather,Rain at departure,vs no weather reported,no weather reported,rain,0.2466464768708792,0.44050531559983985,1366697,22481
+DEN,hangover,Weather,Storm earlier in the day,clear now · 2–9 p.m. departures,no storm in prior 8 h,storm 2–8 h earlier,0.31148433938197634,0.6900438946528332,585641,20048
+DEN,dest_storm,Weather,Storm at the destination hub,clear at the departure hub,destination clear,thunderstorm at destination,0.2272082061170925,0.4936416184971098,74676,865
+DEN,wind,Weather,"Strong wind, nothing falling",clear sky,wind up to 10 mph,wind 30+ mph,0.2312934399603056,0.38134681583476765,773913,9296
+DEN,fog,Weather,"Dense fog, nothing falling","no rain, snow or storm",visibility 10 miles,visibility under 1 mile,0.24595618901870087,0.31950361177995923,1334323,5399
+DEN,swap,Not weather,Aircraft swap,plane still scheduled to be flying elsewhere,normal rotation,swapped-in plane,0.2224459407097545,0.9423208482982727,985862,23388
+DEN,tight_late,Not weather,Late plane + tight turnaround,inbound 15+ min late,90+ min on the ground,under 40 min on the ground,0.35241328413284134,0.9584209296893249,33875,4281
+DEN,diverted,Not weather,Plane's previous flight diverted,landed somewhere else first,previous flight not diverted,previous flight diverted,0.23826321126715844,0.8455114822546973,1007814,1437
+DEN,inbound,Not weather,Plane's previous flight late,arrival delay of the inbound flight,under 15 min late,30+ min late,0.15556466174381406,0.7782271935951296,846799,95927
+DEN,tight,Not weather,Tight turnaround,scheduled ground time,60–90 min,under 40 min,0.16559451512402504,0.551324715218226,411167,31252
+DEN,air_else,Not weather,Airline struggling at its other hubs,"same airline, same day",under 10% late elsewhere,over 50% late elsewhere,0.13490110485809456,0.39602019518249,140199,70908
+DEN,problem_plane,Not weather,Problem plane,this aircraft's record last month,late under 10% last month,late over 50% last month,0.17131018465571693,0.335110345469783,113671,42956
+DEN,after_cancel,Not weather,Morning after mass cancellations,"5–9 a.m., same hub",under 1% cancelled the day before,10%+ cancelled the day before,0.103396727070574,0.3106348345089528,214059,3686
+DEN,busy,Not weather,Heaviest schedule days,within each hub,lightest fifth of days,busiest fifth of days,0.23048354133598914,0.2559196810781911,192786,278689
+DEN,xmas,Not weather,Christmas to New Year,Dec 20 – Jan 3,ordinary days,Dec 20 – Jan 3,0.22367825483139206,0.3177072876932343,1133369,49810
+DEN,sunday,Not weather,Sunday,vs Tuesday,Tuesdays,Sundays,0.2012771879695544,0.24476338892062313,162388,180317
+DEN,slot,Not weather,Crowded departure slot,"15-minute slots, within each hub",quietest fifth,busiest fifth,0.2529101830954846,0.19348401813440844,235724,245059
+DEN,regional,Not weather,Regional partner airline,"e.g. Endeavor, Envoy, SkyWest",mainline airlines,regional partners,0.2458409400081257,0.16018896535635133,932843,257190
+DEN,tg_wed,Not weather,Wednesday before Thanksgiving,vs ordinary days,ordinary days,Wednesday before Thanksgiving,0.22367825483139206,0.1440329218106996,1133369,3159

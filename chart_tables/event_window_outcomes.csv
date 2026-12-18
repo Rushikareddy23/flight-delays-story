@@ -1,0 +1,5 @@
+event,start_date,end_date,metric,numerator,denominator
+CrowdStrike outage,2024-07-19,2024-07-19,late departure share,2046,2941
+FAA NOTAM outage,2023-01-11,2023-01-11,late departure share,1838,2709
+FAA staffing-related flight reductions,2025-11-07,2025-11-16,cancellation share,1941,35186
+"Same dates one month earlier (Oct 7-16, 2025)",2025-10-07,2025-10-16,cancellation share,49,37144

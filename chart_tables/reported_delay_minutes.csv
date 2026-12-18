@@ -1,0 +1,476 @@
+airport,reported_category,scheduled_hour,minutes_per_completed_flight
+All hubs,Late-arriving aircraft,5,1.3121297479382041
+All hubs,Late-arriving aircraft,6,1.4889612643156518
+All hubs,Late-arriving aircraft,7,1.923000676389638
+All hubs,Late-arriving aircraft,8,2.649713840292454
+All hubs,Late-arriving aircraft,9,3.212152959664746
+All hubs,Late-arriving aircraft,10,4.292361835549239
+All hubs,Late-arriving aircraft,11,4.589082320471313
+All hubs,Late-arriving aircraft,12,5.293998541435678
+All hubs,Late-arriving aircraft,13,5.660905340894961
+All hubs,Late-arriving aircraft,14,6.7106830763599765
+All hubs,Late-arriving aircraft,15,6.9396507173027455
+All hubs,Late-arriving aircraft,16,8.399922247470029
+All hubs,Late-arriving aircraft,17,9.763022228351092
+All hubs,Late-arriving aircraft,18,10.576711942403325
+All hubs,Late-arriving aircraft,19,10.718543867364028
+All hubs,Late-arriving aircraft,20,10.14637587426596
+All hubs,Late-arriving aircraft,21,8.665220136258307
+All hubs,Late-arriving aircraft,22,7.64825556270467
+All hubs,Late-arriving aircraft,23,7.2263498720991866
+All hubs,Airline operations,5,4.571538506214427
+All hubs,Airline operations,6,4.522057449478096
+All hubs,Airline operations,7,4.1352966295847216
+All hubs,Airline operations,8,3.795980425258753
+All hubs,Airline operations,9,4.18405779813183
+All hubs,Airline operations,10,4.315811460163877
+All hubs,Airline operations,11,4.745363834191391
+All hubs,Airline operations,12,4.780699517962279
+All hubs,Airline operations,13,4.852475279641453
+All hubs,Airline operations,14,5.567442924463559
+All hubs,Airline operations,15,6.0913828395892216
+All hubs,Airline operations,16,6.275216833121372
+All hubs,Airline operations,17,7.130763274160271
+All hubs,Airline operations,18,7.241154902397388
+All hubs,Airline operations,19,7.793294286061808
+All hubs,Airline operations,20,8.182024748451791
+All hubs,Airline operations,21,8.405756982891395
+All hubs,Airline operations,22,9.276291402176104
+All hubs,Airline operations,23,10.674809301039339
+All hubs,Air traffic system,5,1.4716430479730516
+All hubs,Air traffic system,6,1.6899009583811635
+All hubs,Air traffic system,7,1.8012598925880787
+All hubs,Air traffic system,8,1.906844906857412
+All hubs,Air traffic system,9,2.204230611641573
+All hubs,Air traffic system,10,2.2560181846611265
+All hubs,Air traffic system,11,2.3843373493975903
+All hubs,Air traffic system,12,2.5036849501064276
+All hubs,Air traffic system,13,2.8702025744854542
+All hubs,Air traffic system,14,3.3570846868280184
+All hubs,Air traffic system,15,3.5867533569883965
+All hubs,Air traffic system,16,3.9990868598224347
+All hubs,Air traffic system,17,3.9845154686198905
+All hubs,Air traffic system,18,3.7885103540414162
+All hubs,Air traffic system,19,3.2684273804957007
+All hubs,Air traffic system,20,3.055575269863437
+All hubs,Air traffic system,21,2.380950894281869
+All hubs,Air traffic system,22,2.029462888092883
+All hubs,Air traffic system,23,1.7495909478487313
+All hubs,Extreme weather,5,0.43156870716691836
+All hubs,Extreme weather,6,0.4102084946207854
+All hubs,Extreme weather,7,0.5289242287755478
+All hubs,Extreme weather,8,0.6397451448722598
+All hubs,Extreme weather,9,0.5856832409275501
+All hubs,Extreme weather,10,0.6639385007456364
+All hubs,Extreme weather,11,0.6308449657661483
+All hubs,Extreme weather,12,0.7699618757374347
+All hubs,Extreme weather,13,0.8097519043731652
+All hubs,Extreme weather,14,0.9730277104207653
+All hubs,Extreme weather,15,1.0889259080686093
+All hubs,Extreme weather,16,1.2849238447119238
+All hubs,Extreme weather,17,1.3937722429366246
+All hubs,Extreme weather,18,1.4564239590291694
+All hubs,Extreme weather,19,1.7162819637159779
+All hubs,Extreme weather,20,1.7813648278940921
+All hubs,Extreme weather,21,2.0535181562114087
+All hubs,Extreme weather,22,1.7356742948785664
+All hubs,Extreme weather,23,1.1617081096029314
+ORD,Late-arriving aircraft,5,2.028104170961314
+ORD,Late-arriving aircraft,6,2.140460222290684
+ORD,Late-arriving aircraft,7,2.278309925368749
+ORD,Late-arriving aircraft,8,3.9125688494492046
+ORD,Late-arriving aircraft,9,4.424348664867321
+ORD,Late-arriving aircraft,10,5.692919121782991
+ORD,Late-arriving aircraft,11,7.066389124893798
+ORD,Late-arriving aircraft,12,6.120853623603552
+ORD,Late-arriving aircraft,13,6.406128831753111
+ORD,Late-arriving aircraft,14,7.130685643846401
+ORD,Late-arriving aircraft,15,8.684554794093048
+ORD,Late-arriving aircraft,16,10.216624988701756
+ORD,Late-arriving aircraft,17,10.346123992187891
+ORD,Late-arriving aircraft,18,10.39326105537811
+ORD,Late-arriving aircraft,19,10.733363723956444
+ORD,Late-arriving aircraft,20,10.334745301412298
+ORD,Late-arriving aircraft,21,9.675515213792316
+ORD,Late-arriving aircraft,22,12.497352773478863
+ORD,Late-arriving aircraft,23,12.173618940248026
+ORD,Airline operations,5,4.898989898989899
+ORD,Airline operations,6,4.73479157286063
+ORD,Airline operations,7,3.8164776400070517
+ORD,Airline operations,8,4.2953488372093025
+ORD,Airline operations,9,4.203975254366195
+ORD,Airline operations,10,4.406004776526783
+ORD,Airline operations,11,4.709243840271878
+ORD,Airline operations,12,4.605900887997708
+ORD,Airline operations,13,4.411673589391952
+ORD,Airline operations,14,5.18319400851487
+ORD,Airline operations,15,5.586213783719682
+ORD,Airline operations,16,6.267723177969931
+ORD,Airline operations,17,7.0334518503680705
+ORD,Airline operations,18,6.666381753565163
+ORD,Airline operations,19,7.777644243221682
+ORD,Airline operations,20,8.047574746884928
+ORD,Airline operations,21,8.789613898879184
+ORD,Airline operations,22,9.756862425674024
+ORD,Airline operations,23,8.962795941375422
+ORD,Air traffic system,5,1.8482787054215626
+ORD,Air traffic system,6,2.0224897504561934
+ORD,Air traffic system,7,2.055669820375703
+ORD,Air traffic system,8,2.811467258261934
+ORD,Air traffic system,9,2.472819685207342
+ORD,Air traffic system,10,2.9540605088199765
+ORD,Air traffic system,11,3.1636023789294816
+ORD,Air traffic system,12,3.3917931824692067
+ORD,Air traffic system,13,3.5049971881567132
+ORD,Air traffic system,14,3.9546495126221033
+ORD,Air traffic system,15,4.301202112122233
+ORD,Air traffic system,16,5.326835587960591
+ORD,Air traffic system,17,4.752078221242926
+ORD,Air traffic system,18,4.5294345224706465
+ORD,Air traffic system,19,3.8506542617668695
+ORD,Air traffic system,20,3.523134173256401
+ORD,Air traffic system,21,3.365949268329813
+ORD,Air traffic system,22,3.9257962042844343
+ORD,Air traffic system,23,2.0501691093573844
+ORD,Extreme weather,5,0.41187384044526903
+ORD,Extreme weather,6,0.4988269308244662
+ORD,Extreme weather,7,0.5755421049538697
+ORD,Extreme weather,8,0.832014993880049
+ORD,Extreme weather,9,0.8388565810586457
+ORD,Extreme weather,10,0.8682213431445776
+ORD,Extreme weather,11,0.8977230246389125
+ORD,Extreme weather,12,1.000358063592094
+ORD,Extreme weather,13,1.2553844332409207
+ORD,Extreme weather,14,1.2361788744212063
+ORD,Extreme weather,15,1.35693867106068
+ORD,Extreme weather,16,1.7512879997589708
+ORD,Extreme weather,17,1.82649356502579
+ORD,Extreme weather,18,1.8755049709838498
+ORD,Extreme weather,19,2.1612188021259624
+ORD,Extreme weather,20,2.287378390950208
+ORD,Extreme weather,21,2.760404178797739
+ORD,Extreme weather,22,5.2204936059297875
+ORD,Extreme weather,23,3.290304396843292
+ATL,Late-arriving aircraft,5,2.4124697476086205
+ATL,Late-arriving aircraft,6,1.2799046716978826
+ATL,Late-arriving aircraft,7,1.016885930304291
+ATL,Late-arriving aircraft,8,1.027797641688855
+ATL,Late-arriving aircraft,9,1.6700469483568074
+ATL,Late-arriving aircraft,10,2.142888610763454
+ATL,Late-arriving aircraft,11,2.386577894648502
+ATL,Late-arriving aircraft,12,2.498555286975097
+ATL,Late-arriving aircraft,13,2.48821737634299
+ATL,Late-arriving aircraft,14,3.434350955572102
+ATL,Late-arriving aircraft,15,3.5209317534484685
+ATL,Late-arriving aircraft,16,4.9796869902013405
+ATL,Late-arriving aircraft,17,5.346447504003774
+ATL,Late-arriving aircraft,18,6.46288876680022
+ATL,Late-arriving aircraft,19,6.337763077589432
+ATL,Late-arriving aircraft,20,6.54667029598684
+ATL,Late-arriving aircraft,21,5.263175552332179
+ATL,Late-arriving aircraft,22,4.989385142697258
+ATL,Late-arriving aircraft,23,5.443444486547935
+ATL,Airline operations,5,7.160193615304829
+ATL,Airline operations,6,5.4000427755201805
+ATL,Airline operations,7,4.545629312942054
+ATL,Airline operations,8,3.4651122099657665
+ATL,Airline operations,9,4.257336747759283
+ATL,Airline operations,10,4.4211163954943675
+ATL,Airline operations,11,4.598903404481495
+ATL,Airline operations,12,4.8069031423913655
+ATL,Airline operations,13,4.819405324802773
+ATL,Airline operations,14,5.2179573095060805
+ATL,Airline operations,15,6.033172419134162
+ATL,Airline operations,16,6.236736025596497
+ATL,Airline operations,17,6.782318836981216
+ATL,Airline operations,18,7.171573291168076
+ATL,Airline operations,19,7.603547732955328
+ATL,Airline operations,20,7.830218824336959
+ATL,Airline operations,21,8.03264162300307
+ATL,Airline operations,22,8.714727895914942
+ATL,Airline operations,23,12.468501326259947
+ATL,Air traffic system,5,1.3345626368560561
+ATL,Air traffic system,6,1.459653518286535
+ATL,Air traffic system,7,1.7706698420441014
+ATL,Air traffic system,8,1.463157093952073
+ATL,Air traffic system,9,1.7155356380708493
+ATL,Air traffic system,10,1.832070087609512
+ATL,Air traffic system,11,1.857209462798743
+ATL,Air traffic system,12,2.150969700376637
+ATL,Air traffic system,13,2.5331939895237245
+ATL,Air traffic system,14,3.072313229089104
+ATL,Air traffic system,15,3.4691982686664775
+ATL,Air traffic system,16,4.1532316630355846
+ATL,Air traffic system,17,3.913791605109933
+ATL,Air traffic system,18,4.325565813981535
+ATL,Air traffic system,19,3.4185025495639163
+ATL,Air traffic system,20,3.0014793424618627
+ATL,Air traffic system,21,2.068648056599864
+ATL,Air traffic system,22,1.7434422216004477
+ATL,Air traffic system,23,1.5344827586206897
+ATL,Extreme weather,5,0.35565287541777113
+ATL,Extreme weather,6,0.2435760334871215
+ATL,Extreme weather,7,0.2671907952311952
+ATL,Extreme weather,8,0.3997565614302016
+ATL,Extreme weather,9,0.43062740076824585
+ATL,Extreme weather,10,0.4007108886107634
+ATL,Extreme weather,11,0.3959120112643485
+ATL,Extreme weather,12,0.34104221710045535
+ATL,Extreme weather,13,0.3609471980423894
+ATL,Extreme weather,14,0.5699180938198064
+ATL,Extreme weather,15,0.8230201960227517
+ATL,Extreme weather,16,0.8811952048667024
+ATL,Extreme weather,17,1.2280226942606365
+ATL,Extreme weather,18,1.0899272381309713
+ATL,Extreme weather,19,1.270480184277361
+ATL,Extreme weather,20,1.095423506159982
+ATL,Extreme weather,21,1.64233346161057
+ATL,Extreme weather,22,1.1829445299384442
+ATL,Extreme weather,23,1.7010231148162183
+DFW,Late-arriving aircraft,5,1.3487582734626917
+DFW,Late-arriving aircraft,6,1.9597470834446522
+DFW,Late-arriving aircraft,7,2.256478430197723
+DFW,Late-arriving aircraft,8,3.203878919702737
+DFW,Late-arriving aircraft,9,4.733603120784571
+DFW,Late-arriving aircraft,10,5.210317614889026
+DFW,Late-arriving aircraft,11,6.97313533477388
+DFW,Late-arriving aircraft,12,6.878484721640854
+DFW,Late-arriving aircraft,13,9.714136959451181
+DFW,Late-arriving aircraft,14,8.94057243413902
+DFW,Late-arriving aircraft,15,10.705377694078258
+DFW,Late-arriving aircraft,16,9.866100991281984
+DFW,Late-arriving aircraft,17,12.039566983774508
+DFW,Late-arriving aircraft,18,12.369971225657661
+DFW,Late-arriving aircraft,19,12.995181928525763
+DFW,Late-arriving aircraft,20,13.006422786931024
+DFW,Late-arriving aircraft,21,10.523081783821103
+DFW,Late-arriving aircraft,22,10.409122684376092
+DFW,Late-arriving aircraft,23,19.854410857495374
+DFW,Airline operations,5,4.78248571590202
+DFW,Airline operations,6,4.598183275447502
+DFW,Airline operations,7,4.513980427401638
+DFW,Airline operations,8,3.6613666847924597
+DFW,Airline operations,9,4.336742134237486
+DFW,Airline operations,10,4.274752070300631
+DFW,Airline operations,11,5.271818920202903
+DFW,Airline operations,12,4.625483465885307
+DFW,Airline operations,13,5.559230674996938
+DFW,Airline operations,14,5.762424305160188
+DFW,Airline operations,15,6.519863689355215
+DFW,Airline operations,16,6.157197679245856
+DFW,Airline operations,17,6.993401297029953
+DFW,Airline operations,18,7.799829724865558
+DFW,Airline operations,19,8.154456252837566
+DFW,Airline operations,20,8.771686425833312
+DFW,Airline operations,21,8.683372924394725
+DFW,Airline operations,22,10.855994407549808
+DFW,Airline operations,23,15.774830351634794
+DFW,Air traffic system,5,1.5755501499123155
+DFW,Air traffic system,6,2.1218274111675126
+DFW,Air traffic system,7,1.6989464749350909
+DFW,Air traffic system,8,1.6790864600326265
+DFW,Air traffic system,9,2.4886069488497577
+DFW,Air traffic system,10,2.061731184219752
+DFW,Air traffic system,11,2.7549384702619037
+DFW,Air traffic system,12,2.3091000418585184
+DFW,Air traffic system,13,3.178580178855813
+DFW,Air traffic system,14,3.1886755343926296
+DFW,Air traffic system,15,3.548635398917885
+DFW,Air traffic system,16,3.4182723949737244
+DFW,Air traffic system,17,3.5434908778924523
+DFW,Air traffic system,18,3.1490015195439214
+DFW,Air traffic system,19,2.9679042315639275
+DFW,Air traffic system,20,2.7456017872102763
+DFW,Air traffic system,21,2.2356272745357315
+DFW,Air traffic system,22,2.199720377490388
+DFW,Air traffic system,23,2.6064157927205427
+DFW,Extreme weather,5,0.7900096170164621
+DFW,Extreme weather,6,0.9022174726155491
+DFW,Extreme weather,7,0.8731401038546035
+DFW,Extreme weather,8,0.8515497553017944
+DFW,Extreme weather,9,0.9314958620438223
+DFW,Extreme weather,10,0.9946947329058997
+DFW,Extreme weather,11,1.263834612967986
+DFW,Extreme weather,12,1.1016324822101298
+DFW,Extreme weather,13,1.2549001592551758
+DFW,Extreme weather,14,1.2437347963355934
+DFW,Extreme weather,15,1.5587989119062566
+DFW,Extreme weather,16,1.5404258766112129
+DFW,Extreme weather,17,1.5271896843220873
+DFW,Extreme weather,18,1.7147891498097876
+DFW,Extreme weather,19,2.237790358297738
+DFW,Extreme weather,20,2.1312101749130514
+DFW,Extreme weather,21,2.6513100155633826
+DFW,Extreme weather,22,2.6480601188395667
+DFW,Extreme weather,23,0.7125231338679827
+DEN,Late-arriving aircraft,5,0.5749687108886108
+DEN,Late-arriving aircraft,6,0.8937123465263479
+DEN,Late-arriving aircraft,7,1.9254034598862184
+DEN,Late-arriving aircraft,8,2.2945036195064423
+DEN,Late-arriving aircraft,9,2.8954845783747505
+DEN,Late-arriving aircraft,10,3.6928590101080516
+DEN,Late-arriving aircraft,11,4.141191674228051
+DEN,Late-arriving aircraft,12,5.32179415596501
+DEN,Late-arriving aircraft,13,4.929519124457192
+DEN,Late-arriving aircraft,14,6.859254059446179
+DEN,Late-arriving aircraft,15,7.006531073718142
+DEN,Late-arriving aircraft,16,9.231127731420758
+DEN,Late-arriving aircraft,17,10.699977438629434
+DEN,Late-arriving aircraft,18,13.33998146304624
+DEN,Late-arriving aircraft,19,12.347467114469634
+DEN,Late-arriving aircraft,20,10.849076554349358
+DEN,Late-arriving aircraft,21,11.381911088400614
+DEN,Late-arriving aircraft,22,11.197073410665245
+DEN,Late-arriving aircraft,23,7.67081435984327
+DEN,Airline operations,5,3.464580725907384
+DEN,Airline operations,6,3.770475863646763
+DEN,Airline operations,7,3.7523510971786833
+DEN,Airline operations,8,3.75560490295708
+DEN,Airline operations,9,4.003440681330523
+DEN,Airline operations,10,4.1521218194492855
+DEN,Airline operations,11,4.631801809233139
+DEN,Airline operations,12,5.261458809197503
+DEN,Airline operations,13,4.861441825436249
+DEN,Airline operations,14,6.424953355624111
+DEN,Airline operations,15,6.314682286717744
+DEN,Airline operations,16,6.495813914548043
+DEN,Airline operations,17,7.470833970146212
+DEN,Airline operations,18,7.5369880882908245
+DEN,Airline operations,19,7.643535667835564
+DEN,Airline operations,20,8.145096104140233
+DEN,Airline operations,21,8.281410321921308
+DEN,Airline operations,22,7.961962536377423
+DEN,Airline operations,23,8.39277771894525
+DEN,Air traffic system,5,1.2524941891650276
+DEN,Air traffic system,6,1.3810722184092121
+DEN,Air traffic system,7,1.5741756646929062
+DEN,Air traffic system,8,1.549086027575997
+DEN,Air traffic system,9,2.324199143610636
+DEN,Air traffic system,10,2.1643102997560124
+DEN,Air traffic system,11,2.2914501361049244
+DEN,Air traffic system,12,2.378610222831328
+DEN,Air traffic system,13,2.405218965821142
+DEN,Air traffic system,14,3.0158683243123416
+DEN,Air traffic system,15,3.093347445905149
+DEN,Air traffic system,16,3.3652778165378283
+DEN,Air traffic system,17,3.834166648472013
+DEN,Air traffic system,18,2.7056743675122723
+DEN,Air traffic system,19,2.9473255297081047
+DEN,Air traffic system,20,2.8411462004793457
+DEN,Air traffic system,21,2.2236893203883494
+DEN,Air traffic system,22,2.0166823789810224
+DEN,Air traffic system,23,1.8882770306046808
+DEN,Extreme weather,5,0.23879849812265333
+DEN,Extreme weather,6,0.23223137344619843
+DEN,Extreme weather,7,0.3244078718216649
+DEN,Extreme weather,8,0.35369540943706324
+DEN,Extreme weather,9,0.32004953068728553
+DEN,Extreme weather,10,0.2465362495643081
+DEN,Extreme weather,11,0.41214358382138633
+DEN,Extreme weather,12,0.4729539955670609
+DEN,Extreme weather,13,0.49709968433028345
+DEN,Extreme weather,14,0.6206934771765836
+DEN,Extreme weather,15,0.824238342093552
+DEN,Extreme weather,16,1.0360980102140485
+DEN,Extreme weather,17,1.1624273123585365
+DEN,Extreme weather,18,0.7149085167004222
+DEN,Extreme weather,19,1.2722378623993678
+DEN,Extreme weather,20,1.5378189764556605
+DEN,Extreme weather,21,1.1018088911599386
+DEN,Extreme weather,22,0.43324998975283846
+DEN,Extreme weather,23,0.397437255109605
+ATL,Security,5,0.040912757865621756
+ATL,Security,6,0.025359772678664183
+ATL,Security,7,0.018277549029453537
+ATL,Security,8,0.009714720426017497
+ATL,Security,9,0.011498079385403329
+ATL,Security,10,0.015259073842302878
+ATL,Security,11,0.010648912263033728
+ATL,Security,12,0.009916240373264378
+ATL,Security,13,0.019104546091788487
+ATL,Security,14,0.03566641846612063
+ATL,Security,15,0.06304050391098949
+ATL,Security,16,0.030416890320271964
+ATL,Security,17,0.032427466511067794
+ATL,Security,18,0.033406139868948234
+ATL,Security,19,0.02713956647569547
+ATL,Security,20,0.023054072925666
+ATL,Security,21,0.025546905064977355
+ATL,Security,22,0.015214045886961387
+ATL,Security,23,0.012362637362637362
+DEN,Security,5,0.028857500446987306
+DEN,Security,6,0.012792648516739114
+DEN,Security,7,0.008243353070939277
+DEN,Security,8,0.008368148343307364
+DEN,Security,9,0.007259459510553628
+DEN,Security,10,0.01720982920878355
+DEN,Security,11,0.0109777557810223
+DEN,Security,12,0.023010676277007935
+DEN,Security,13,0.019589148653195956
+DEN,Security,14,0.06107180462933885
+DEN,Security,15,0.014276951203377394
+DEN,Security,16,0.0313956408896827
+DEN,Security,17,0.013944382582621923
+DEN,Security,18,0.015945213003329788
+DEN,Security,19,0.011713669514825241
+DEN,Security,20,0.032238357065651584
+DEN,Security,21,0.040899335717935616
+DEN,Security,22,0.01795302701151781
+DEN,Security,23,0.007730594090860955
+DFW,Security,5,0.018498614018215762
+DFW,Security,6,0.025202600409653577
+DFW,Security,7,0.010560215698022768
+DFW,Security,8,0.0114700018125793
+DFW,Security,9,0.01255969958802727
+DFW,Security,10,0.015682089075512416
+DFW,Security,11,0.03267282730295925
+DFW,Security,12,0.01714524905818334
+DFW,Security,13,0.02992159745191719
+DFW,Security,14,0.02022669634076911
+DFW,Security,15,0.025872119092458075
+DFW,Security,16,0.03004222314476362
+DFW,Security,17,0.028817280274546418
+DFW,Security,18,0.028666573266803892
+DFW,Security,19,0.03515339071779999
+DFW,Security,20,0.046495392348506005
+DFW,Security,21,0.03016721860116784
+DFW,Security,22,0.026214610276127228
+DFW,Security,23,0.006785934608266502
+ORD,Security,5,0.037449323163608876
+ORD,Security,6,0.01597269948100576
+ORD,Security,7,0.007561066384595796
+ORD,Security,8,0.006364749082007344
+ORD,Security,9,0.005091961379003311
+ORD,Security,10,0.00609514324969801
+ORD,Security,11,0.009685641461342397
+ORD,Security,12,0.008020624462904613
+ORD,Security,13,0.016496147281391517
+ORD,Security,14,0.012855174699856014
+ORD,Security,15,0.011808910359634998
+ORD,Security,16,0.04227049501370853
+ORD,Security,17,0.024237568230757674
+ORD,Security,18,0.011372531377929731
+ORD,Security,19,0.011261797950705027
+ORD,Security,20,0.017210835205510634
+ORD,Security,21,0.009952236874655096
+ORD,Security,22,0.019304390323368902
+ORD,Security,23,0.007328072153325817
+All hubs,Security,5,0.029533046811476362
+All hubs,Security,6,0.01829333404522278
+All hubs,Security,7,0.01078483017009485
+All hubs,Security,8,0.009082913368431145
+All hubs,Security,9,0.00869513352592462
+All hubs,Security,10,0.013484467657581337
+All hubs,Security,11,0.014439254816623321
+All hubs,Security,12,0.014378123906817898
+All hubs,Security,13,0.020462888375890016
+All hubs,Security,14,0.028594958136981288
+All hubs,Security,15,0.03230677287385923
+All hubs,Security,16,0.032888114712104684
+All hubs,Security,17,0.023198951963212637
+All hubs,Security,18,0.021809545015957842
+All hubs,Security,19,0.021194528391919834
+All hubs,Security,20,0.028886548609759727
+All hubs,Security,21,0.026679293454883516
+All hubs,Security,22,0.018798436584686596
+All hubs,Security,23,0.009932477588551149
