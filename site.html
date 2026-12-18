@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Flight Delays at Four U.S. Hubs</title>
+<meta name="description" content="At four large U.S. hubs, one departure in ten leaves late at 6 a.m. and one in three by 7 p.m. By evening the largest share of delay arrives with the aircraft itself.">
+<style>
+__FONTS__
+:root{
+  --paper:#ffffff; --ink:#1a1a1a; --ink-2:#5c5c5c; --ink-3:#8f8f8f; --rule:#e6e6e6; --axis:#c2c2c2; --wash:#f6f6f4;
+  --plane:#f47230; --weather:#257de0;
+  --serif:'Newsreader',Georgia,'Times New Roman',serif; --sans:'Public Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:19px/1.6 var(--serif);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration-color:var(--plane);text-decoration-thickness:2px;text-underline-offset:3px}
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--weather);outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:8px 12px;z-index:9}
+.col{width:min(680px,calc(100% - 40px));margin:0 auto}
+.wide{width:min(1180px,calc(100% - 40px));margin:0 auto}
+
+/* top bar */
+.bar{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--rule);font:500 14px/1 var(--sans)}
+.bar .wide{display:flex;align-items:center;gap:22px;height:48px;overflow-x:auto;white-space:nowrap}
+.bar .name{font:italic 500 19px/1 var(--serif);text-decoration:none;margin-right:auto}
+.bar nav a{text-decoration:none;color:var(--ink-2);padding:15px 0;border-bottom:2px solid transparent}
+.bar nav a.on{color:var(--ink);border-color:var(--ink)}
+.bar nav{display:flex;gap:20px}
+.progress{position:absolute;left:0;bottom:-1px;height:2px;width:0;background:var(--plane)}
+
+/* opening */
+.open{padding:72px 0 40px}
+.open .title{font:italic 500 22px/1.2 var(--serif);margin:0 0 26px;color:var(--ink-2)}
+.open h1{font:500 clamp(40px,6.4vw,76px)/1.04 var(--serif);letter-spacing:-.02em;margin:0 0 28px;max-width:16ch}
+.open h1 .late{color:var(--ink)}
+.open .dek{font-size:22px;line-height:1.5;margin:0 0 30px;max-width:34em;color:#333}
+.byline{font:400 14px/1.6 var(--sans);color:var(--ink-2);border-top:1px solid var(--rule);padding-top:14px;max-width:680px}
+.byline b{color:var(--ink);font-weight:600}
+
+/* prose */
+.prose p{margin:0 0 1em}
+.chapter{padding:40px 0 0}
+.chapter h2{font:500 clamp(30px,4vw,44px)/1.12 var(--serif);letter-spacing:-.015em;margin:0 0 16px}
+.chapter .lede{margin:0 0 8px}
+.kicker{font:600 15px/1 var(--sans);color:var(--ink-2);margin:0 0 14px}
+
+/* scrollytelling */
+.scrolly{display:grid;grid-template-columns:minmax(260px,360px) 1fr;gap:56px;align-items:start;margin-top:24px}
+.steps{padding:10vh 0 30vh}
+.step{min-height:72vh;display:flex;align-items:center}
+.step > div{font-size:19px;line-height:1.55;border-left:3px solid var(--rule);padding:2px 0 2px 20px;transition:border-color .3s,opacity .3s;opacity:.35}
+.step.on > div{border-color:var(--ink);opacity:1}
+.step:first-child{min-height:55vh}
+.sticky{position:sticky;top:64px;height:calc(100vh - 80px);display:flex;align-items:center}
+.sticky figure{width:100%}
+figure{margin:0}
+.fig-head{display:flex;justify-content:space-between;align-items:flex-end;gap:10px 18px;flex-wrap:wrap;margin:0 0 6px;font-family:var(--sans)}
+.fig-head .t{font:600 15px/1.35 var(--sans);max-width:34em}
+.fig-head .s{display:block;font-weight:400;color:var(--ink-2);font-size:13.5px}
+label.sel{font:500 13px/1 var(--sans);color:var(--ink-2);display:inline-flex;align-items:center;gap:8px}
+select{font:500 14px/1 var(--sans);color:var(--ink);background:#fff;border:1px solid var(--axis);border-radius:4px;padding:6px 26px 6px 10px}
+.legend{display:flex;flex-wrap:wrap;gap:4px 18px;font:400 13px/1.4 var(--sans);color:var(--ink-2);margin:4px 0 2px}
+.legend i{display:inline-block;width:18px;height:0;border-top:2.5px solid var(--c);vertical-align:middle;margin-right:6px}
+.legend i.dash{border-top-style:dashed}
+.legend i.dot{width:10px;height:10px;border:2px solid var(--c);border-radius:50%;background:var(--f,transparent)}
+.chart svg{display:block;width:100%;height:auto;overflow:visible}
+.chart text{font-family:var(--sans);font-size:13px;fill:var(--ink-2)}
+.chart .tick{font-size:12px;fill:var(--ink-3)}
+.chart .lab{font-size:13.5px;font-weight:600;fill:var(--ink);paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round}
+.chart .grid line{stroke:var(--rule)}
+.chart .base{stroke:var(--axis)}
+.fade{transition:opacity .5s}
+.readout{font:400 13.5px/1.45 var(--sans);color:var(--ink-2);min-height:2.9em;margin:8px 0 0}
+.readout b{color:var(--ink);font-weight:600}
+.src{font:400 12px/1.45 var(--sans);color:var(--ink-3);margin:8px 0 0}
+.picker{display:flex;align-items:center;gap:12px;font:500 13px/1.2 var(--sans);color:var(--ink-2);margin-top:6px}
+.picker input{flex:1;accent-color:var(--ink);max-width:420px}
+
+/* grid chart */
+.handoff{display:grid;grid-template-columns:92px repeat(6,1fr);gap:3px;font-family:var(--sans)}
+.handoff .h{font-size:12px;color:var(--ink-2);text-align:center;align-self:end;line-height:1.2;padding-bottom:4px}
+.handoff .r{font-size:12.5px;font-weight:600;align-self:center;text-align:right;padding-right:8px}
+.handoff button{height:clamp(38px,6.6vh,56px);border:0;border-radius:2px;font:600 14px/1 var(--sans);cursor:crosshair;transition:opacity .45s,box-shadow .3s}
+.handoff button.dim{opacity:.16}
+.handoff button.ring{box-shadow:inset 0 0 0 2.5px var(--ink)}
+.handoff button.few{background-image:repeating-linear-gradient(45deg,transparent 0 5px,rgba(255,255,255,.55) 5px 7px)}
+.axis-x{font:600 12.5px/1 var(--sans);color:var(--ink-2);text-align:center;margin:0 0 6px 92px}
+.ramp{display:flex;align-items:center;gap:8px;font:400 12px/1 var(--sans);color:var(--ink-2);margin-top:10px;flex-wrap:wrap}
+.ramp i{display:inline-block;width:120px;height:8px;background:linear-gradient(90deg,#fff4ec,#fdd6bd,#f9a878,#f47230,#c4521a,#8a3510)}
+
+/* ranked chart */
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0 6px;font-family:var(--sans)}
+.tabs button{font:500 14px/1 var(--sans);border:1px solid var(--axis);background:#fff;color:var(--ink);padding:9px 13px;border-radius:999px;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.tabnote{font-size:19px;line-height:1.55;min-height:3.2em;margin:10px 0 14px;max-width:38em}
+.rank{font-family:var(--sans)}
+.rank-axis,.rank-row{display:grid;grid-template-columns:minmax(200px,1fr) minmax(300px,2fr);gap:16px;align-items:center}
+.rank-axis{border-bottom:1px solid var(--axis);padding:0 0 4px}
+.rank-axis svg text{font-size:9.5px;fill:var(--ink-3)}
+.rank-axis>span{font:600 12px/1.2 var(--sans);color:var(--ink-2)}
+.rank-axis>span:last-child{text-align:right}
+.rank-axis svg text.ttl{font-size:10px;font-weight:600;fill:var(--ink-2)}
+.rank-group{font:700 13.5px/1.2 var(--sans);padding:10px 0 2px;border-bottom:1px solid var(--axis);transition:opacity .45s}
+.rank-row svg text.nl{font:400 10px var(--sans);fill:#6b6964}
+.how{font:400 13.5px/1.4 var(--sans);color:var(--ink-2);margin:2px 0 6px;max-width:62em}
+.how b{color:var(--ink)}
+.rank-row svg text.gl{font:700 11px var(--sans);fill:var(--ink)}
+.legend .sw{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.rank-row{padding:6px 0;border-bottom:1px solid #f0f0f0;transition:opacity .45s;cursor:default}
+.rank-row:hover,.rank-row:focus{background:#faf7f4;outline:none}
+.rank-row.dim{opacity:.18}
+.rank-row p{margin:0;font:600 14.5px/1.25 var(--sans)}
+.rank-row small{display:block;font:400 12.5px/1.3 var(--sans);color:var(--ink-2)}
+.rank-row .v{text-align:right;font:600 14.5px/1.2 var(--sans)}
+.rank-row .v span{font-weight:400;color:var(--ink-2)}
+.rank-row .v small{text-align:right}
+.rank-row svg{display:block;width:100%;height:auto}
+.rank-row.low p,.rank-row.low .v{color:var(--ink-2)}
+.bar-g{transition:x2 .8s cubic-bezier(.2,.7,.2,1)}
+
+/* postscript, takeaway, about */
+.ps{border-top:1px solid var(--rule);margin-top:56px;padding-top:28px}
+.ps h3,.takeaway h3,.about h3{font:600 17px/1.3 var(--sans);margin:0 0 10px}
+.ps ul{list-style:none;padding:0;margin:0}
+.ps li{padding:12px 0;border-bottom:1px solid #f0f0f0}
+.ps li b{font:600 26px/1 var(--sans);margin-right:8px}
+.takeaway{background:var(--wash);margin-top:80px;padding:64px 0}
+.takeaway h2{font:500 clamp(32px,4.6vw,52px)/1.08 var(--serif);letter-spacing:-.02em;margin:0 0 20px}
+.takeaway ol,.takeaway ul{padding-left:1.2em;margin:0 0 1em}
+.takeaway li{margin:.3em 0}
+.about{padding:64px 0 40px}
+.about h2{font:500 32px/1.1 var(--serif);margin:0 0 12px}
+.about .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;font:400 14.5px/1.5 var(--sans);color:var(--ink-2);margin:20px 0 26px}
+.about .facts b{display:block;color:var(--ink);font-weight:600;margin-bottom:4px}
+details.article{border-top:2px solid var(--ink);margin-top:10px}
+details.article > summary{list-style:none;cursor:pointer;font:600 17px/1 var(--sans);padding:18px 0;display:flex;justify-content:space-between;align-items:center}
+details.article > summary::-webkit-details-marker{display:none}
+details.article > summary::after{content:"+";font:400 28px/1 var(--sans)}
+details.article[open] > summary::after{content:"\2212"}
+.art{font:400 15.5px/1.6 var(--sans);color:#262626}
+.art h3{font:600 18px/1.3 var(--sans);margin:28px 0 8px}
+.art table{border-collapse:collapse;width:100%;font-size:13.5px;margin:6px 0}
+.art th,.art td{text-align:left;vertical-align:top;padding:7px 8px;border-bottom:1px solid var(--rule)}
+.art th{font-weight:600;border-bottom:1px solid var(--ink)}
+.art .table-scroll{overflow-x:auto}
+.art .refs p{padding-left:2em;text-indent:-2em;margin:.35em 0;overflow-wrap:anywhere}
+.art code{font-size:.92em}
+.art ol{padding-left:1.3em}
+details.data{margin:8px 0;border-bottom:1px solid var(--rule)}
+details.data summary{cursor:pointer;font:500 14.5px/1 var(--sans);padding:12px 0}
+details.data .table-scroll{max-height:360px;overflow:auto}
+footer{border-top:1px solid var(--rule);padding:22px 0 40px;font:400 13px/1.5 var(--sans);color:var(--ink-2)}
+
+
+.hint{font:500 13px/1 var(--sans);color:var(--ink-3);margin:44px 0 0;display:flex;align-items:center;gap:10px}
+.hint::before{content:"";width:1px;height:28px;background:var(--ink-3);animation:hint 1.8s ease-in-out infinite}
+@keyframes hint{0%,100%{transform:translateY(-4px);opacity:.3}50%{transform:translateY(4px);opacity:1}}
+.foot{display:flex;justify-content:space-between;align-items:flex-end;gap:16px}
+.dots{display:flex;gap:6px;flex:none;padding-bottom:3px}
+.dots i{width:7px;height:7px;border-radius:50%;background:var(--rule);transition:background .3s,transform .3s}
+.dots i.on{background:var(--ink);transform:scale(1.25)}
+.handoff button.pre{opacity:0;transform:scale(.9)}
+.handoff button{transition:opacity .45s,box-shadow .3s,transform .45s}
+.handoff button.hot{box-shadow:inset 0 0 0 2.5px var(--ink)}
+.handoff button.walk{opacity:.55}
+#s-rank .sticky figure{transform-origin:top left}
+#s-rank .rank-row small{display:none}
+#s-rank .rank-row small.cmp{display:block;font-size:11.5px;line-height:1.2;color:#7a7771}
+.rank-row small.cmp{color:#7a7771}
+#s-rank .rank-row{padding:2px 0}
+#s-rank .rank-row p{font-size:13.5px}
+#s-rank .rank-row .v{font-size:13.5px}
+#s-rank .rank-row .v small{display:none}
+#s-rank .rank-axis,#s-rank .rank-row{grid-template-columns:minmax(190px,1fr) 400px;gap:14px}
+#s-rank .rank-row .v{white-space:nowrap}
+#s-rank .rank-axis svg text{font-size:12.5px}
+#s-rank .rank-axis svg text.ttl{font-size:11.5px}
+#s-rank .rank-row svg text.gl{font-size:12px}
+#s-rank .rank-row svg text.nl{font-size:11px}
+#s-rank .rank-group{padding:6px 0 1px;font-size:13px}
+#s-rank .tabs{margin:6px 0 2px}
+#s-rank .tabs button{font-size:12.5px;padding:7px 11px}
+#s-rank .tabnote{display:none}
+.live{font-weight:700}
+.step.scrub{min-height:150vh}
+#s-rank .sticky{align-items:flex-start;padding-top:8px}
+
+@media (max-width:900px){
+  body{font-size:18px}
+  .scrolly{display:flex;flex-direction:column;margin-top:10px}
+  .sticky{order:-1;top:48px;height:auto;z-index:1;background:#fff;padding:8px 0 6px;display:block;border-bottom:1px solid var(--rule)}
+  .steps{position:relative;z-index:2;padding:8vh 0 12vh;margin-top:-6vh;pointer-events:none}
+  .src,.sticky .picker{font-size:11px}
+  .fig-head .s{display:none}
+  .chart #hour-plot text,.chart #cause-plot text{font-size:21px}
+  .chart #hour-plot .tick,.chart #cause-plot .tick{font-size:19px}
+  .chart #hour-plot .lab,.chart #cause-plot .lab{font-size:22px;stroke-width:6px}
+  .chart .endlab{display:none}
+  .step{min-height:85vh;align-items:flex-end}
+  .step:first-child{min-height:60vh}
+  .step.scrub{min-height:140vh}
+  .step > div{background:rgba(255,255,255,.96);border:1px solid var(--rule);border-left:3px solid var(--ink);padding:14px 16px;opacity:1;box-shadow:0 2px 10px rgba(0,0,0,.06);pointer-events:auto}
+  .rank-axis,.rank-row{grid-template-columns:1fr;gap:2px 10px}
+  .rank-axis>span:first-child{display:none}
+  .rank-row>div:first-child{grid-column:1/-1}
+  #s-rank .steps{display:none}
+  #s-rank .sticky{position:static;border:0;padding:0}
+  #s-rank .tabnote{display:block}
+  #s-rank .rank-row small,#s-rank .rank-row .v small{display:block}
+  #s-rank .rank-axis,#s-rank .rank-row{grid-template-columns:1fr;gap:2px 10px}
+  #s-rank .rank-row .v{white-space:normal}
+  .hint{display:none}
+  .about .facts{grid-template-columns:1fr}
+  .handoff{grid-template-columns:70px repeat(6,1fr)}
+  .axis-x{margin-left:70px}
+  .handoff button{font-size:12px;height:40px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}.handoff button.pre{opacity:1;transform:none}}
+@media print{.bar,.skip,select,.tabs,.picker{display:none}.scrolly{display:block}.sticky{position:static;height:auto}.step{min-height:0}.step>div{opacity:1}.steps{padding:0}details.article,details.data{display:block}details.article>*,details.data>*{display:block}.takeaway{print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<a class="skip" href="#day">Skip to the story</a>
+<header class="bar"><div class="wide"><a class="name" href="#top">Flight Delays at Four U.S. Hubs</a><nav aria-label="Sections"><a href="#day">The day</a><a href="#causes">The causes</a><a href="#handoff">The hand-off</a><a href="#reasons">Every reason</a><a href="#takeaway">Takeaway</a><a href="#about">About</a></nav></div><div class="progress" id="progress"></div></header>
+
+<main id="top">
+<section class="open col">
+<p class="title">Flight Delays at Four U.S. Hubs</p>
+<h1>At 6 a.m., one flight in ten leaves late. By 7 p.m., it’s one in three.</h1>
+<p class="dek">Five years of departures from Chicago O’Hare, Atlanta, Dallas/Fort Worth and Denver show that the evening slump is mostly not about the weather. The delay rides in with the airplane.</p>
+<div class="byline">Data: U.S. Bureau of Transportation Statistics, 6,085,003 scheduled departures from September 2021 to August 2026, with NOAA hourly weather. A departure counts as late when it leaves 15 minutes or more after schedule.</div>
+<p class="hint" aria-hidden="true">Scroll down: the charts change as you read</p>
+</section>
+
+<!-- ============ CHART 1 ============ -->
+<section class="chapter" id="day">
+<div class="col prose"><h2>Delays pile up as the day goes on</h2></div>
+<div class="wide scrolly" id="s-day">
+  <div class="steps">
+    <div class="step"><div>At the start of the day, the odds are good. Of flights scheduled to leave at 6 a.m., <b data-num="hourall|6"></b> left late.</div></div>
+    <div class="step scrub"><div>Now keep scrolling, and watch the day unfold hour by hour. The share of late departures climbs almost without a break, to <b data-num="hourall|19"></b> by 7 p.m.</div></div>
+    <div class="step"><div>It isn’t just traffic. The 8 a.m. hour schedules more flights than 7 p.m., about <b data-num="vol|8"></b> a day against <b data-num="vol|19"></b>, yet only <b data-num="hourall|8"></b> of them left late.</div></div>
+    <div class="step"><div>Summer makes it worse. On June to August evenings, <b data-num="hour|Jun–Aug|19"></b> of 7 p.m. flights left late, against <b data-num="hour|Sep–May|19"></b> the rest of the year. July is the worst month: <b data-num="july"></b>.</div></div>
+    <div class="step"><div>Your turn. Drag the slider, hover over the chart or pick an airport to see how late your departure time ran.</div></div>
+  </div>
+  <div class="sticky"><figure class="chart" aria-labelledby="hour-t">
+    <div class="fig-head"><div class="t" id="hour-t">Share of departures leaving 15+ minutes late, by scheduled hour<span class="s">Pooled over five years · local time at the departure airport</span></div><label class="sel">Airport <select id="hour-hub"></select></label></div>
+    <div class="legend" id="hour-legend"></div>
+    <div id="hour-plot"></div>
+    <div class="picker"><label for="pick-hour">Your departure time</label><input id="pick-hour" type="range" min="5" max="23" step="1" value="19"></div>
+    <p class="readout" id="hour-read" aria-live="polite"></p>
+    <div class="foot"><p class="src">Late share = late departures ÷ flights that departed in that hour and season; cancelled flights excluded. Source: U.S. DOT Bureau of Transportation Statistics, Reporting Carrier On-Time Performance.</p><div class="dots" id="dots-s-day" aria-hidden="true"></div></div>
+  </figure></div>
+</div>
+</section>
+
+<!-- ============ CHART 2 ============ -->
+<section class="chapter" id="causes">
+<div class="col prose"><h2>By evening, the biggest reported cause is a plane that arrived late</h2></div>
+<div class="wide scrolly" id="s-causes">
+  <div class="steps">
+    <div class="step scrub"><div>For every delay of 15 minutes or more, airlines report a cause. “Late-arriving aircraft” means the plane showed up late from its previous flight. Scroll to watch it grow from 1.3 minutes per flight at 5 a.m. to <b>10.7 minutes</b> at 7 p.m.</div></div>
+    <div class="step"><div>Now the other four causes. From midday until 9 p.m., late-arriving aircraft is the largest of the five, ahead of airline operations, the air traffic system and extreme weather.</div></div>
+    <div class="step"><div>After 10 p.m., airline operations take over as the largest cause. Routine weather is filed under the air traffic system, so the blue line understates weather’s full role.</div></div>
+    <div class="step"><div>These are the airlines’ own labels. Hover over the chart to read every cause at any hour; the next chart tests them by following each airplane.</div></div>
+  </div>
+  <div class="sticky"><figure class="chart" aria-labelledby="cause-t">
+    <div class="fig-head"><div class="t" id="cause-t">Reported delay minutes per flight, by cause and hour<span class="s">Pooled over five years · minutes ÷ all completed flights in that hour</span></div><label class="sel">Airport <select id="cause-hub"></select></label></div>
+    <div class="legend" id="cause-legend"></div>
+    <div id="cause-plot"></div>
+    <p class="readout" id="cause-read" aria-live="polite"></p>
+    <div class="foot"><p class="src">Airlines assign each arrival delay of 15+ minutes to five BTS categories; completed flights exclude cancellations and diversions. Source: U.S. DOT Bureau of Transportation Statistics; <a href="https://www.bts.gov/topics/airlines-and-airports/understanding-reporting-causes-flight-delays-and-cancellations">cause definitions</a>.</p><div class="dots" id="dots-s-causes" aria-hidden="true"></div></div>
+  </figure></div>
+</div>
+</section>
+
+<!-- ============ CHART 3 ============ -->
+<section class="chapter" id="handoff">
+<div class="col prose"><h2>A late arrival becomes a late departure when the schedule leaves too little time on the ground</h2>
+<p class="lede">The study linked each of 5,979,676 departures, by tail number, to the same airplane’s previous flight anywhere in the U.S. This chart uses calm days only, so local weather can’t be the explanation.</p></div>
+<div class="wide scrolly" id="s-handoff">
+  <div class="steps">
+    <div class="step"><div>Each square is a group of flights. Start with a plane that arrived on time and had 60 to 89 minutes on the ground: it left late <b data-num="grid|0–14 min|60–89 min"></b> of the time.</div></div>
+    <div class="step"><div>The same kind of plane arriving 30 to 59 minutes late, with only 30 to 44 minutes on the ground, left late <b data-num="grid|30–59 min|30–44 min"></b> of the time.</div></div>
+    <div class="step scrub"><div>Keep that late plane and scroll to give it more time on the ground. The late share falls from <b data-num="grid|30–59 min|30–44 min"></b> to <b data-num="grid|30–59 min|2 h+"></b> with two hours or more.</div></div>
+    <div class="step"><div>The outlined squares are where at least half of departures left late. They form a staircase: the later the plane arrives, the more ground time it needs to recover.</div></div>
+    <div class="step"><div>Your turn. Pick an airport, or hover over any square for its exact share and number of flights.</div></div>
+  </div>
+  <div class="sticky"><figure class="chart" aria-labelledby="grid-t">
+    <div class="fig-head"><div class="t" id="grid-t">Share of departures leaving 15+ minutes late, by the plane’s arrival delay and its scheduled ground time<span class="s">Calm days only · aircraft swaps and first flights of the day left out</span></div><label class="sel">Airport <select id="grid-hub"></select></label></div>
+    <div id="grid-plot"></div>
+    <div class="ramp"><span>0%</span><i aria-hidden="true"></i><span>100% late</span><span style="margin-left:12px">Striped: fewer than 300 departures</span></div>
+    <p class="readout" id="grid-read" aria-live="polite"></p>
+    <div class="foot"><p class="src">Calm: no weather reported in the 90 minutes before departure, no thunderstorm or snow at the hub in the previous 12 hours, wind under 20 mph. Sources: BTS flight records linked by tail number; NOAA Local Climatological Data v2.</p><div class="dots" id="dots-s-handoff" aria-hidden="true"></div></div>
+  </figure></div>
+</div>
+</section>
+
+<!-- ============ CHART 4 ============ -->
+<section class="chapter" id="reasons">
+<div class="col prose"><h2>On a calm day, a late plane matters at least as much as a thunderstorm</h2>
+<p class="lede">Each row sets one possible reason against a comparison group without it. Weather rows are blue. The other rows are orange and use calm days only.</p></div>
+<div class="wide scrolly" id="s-rank">
+  <div class="steps">
+    <div class="step" data-view="storm1"><div>Start with the weather. A thunderstorm at departure lifts the late share from <b data-num="reason|thunderstorm|ref"></b> to <b data-num="reason|thunderstorm|cond"></b>, the biggest weather effect in the study.</div></div>
+    <div class="step" data-view="storm"><div>Now a calm day with a plane whose previous flight landed 30+ minutes late: <b data-num="reason|inbound|ref"></b> rises to <b data-num="reason|inbound|cond"></b>. That is more than the thunderstorm.</div></div>
+    <div class="step" data-view="all"><div>Here are all 21 reasons, sorted by the size of the gap. <b data-num="nwtop"></b> of the top five are about the airplane, not the weather.</div></div>
+    <div class="step" data-view="Weather"><div>The weather reasons: storms matter most, including storms that passed hours earlier or are waiting at the destination. Dense fog with nothing falling barely moves the share.</div></div>
+    <div class="step" data-view="Not weather"><div>The calm-day reasons: trouble travels with the plane and the airline, such as a plane that was often late last month, or an airline struggling at its other hubs that day.</div></div>
+    <div class="step" data-view="myths"><div>Three common beliefs fail: crowded departure slots, regional partner airlines and the day before Thanksgiving all come with <em>fewer</em> late departures.</div></div>
+    <div class="step" data-view="all"><div>Your turn. Use the buttons to switch views, pick an airport, or hover over a value to see its comparison group.</div></div>
+  </div>
+  <div class="sticky"><figure class="chart" aria-labelledby="rank-t">
+    <div class="fig-head"><div class="t" id="rank-t">Out of every 100 flights, how many leave late, normally and when each reason happens?</div><label class="sel">Airport <select id="rank-hub"></select></label></div>
+    <div class="tabs" role="group" aria-label="What to show">
+      <button type="button" data-view="storm" aria-pressed="true">Storm vs late plane</button>
+      <button type="button" data-view="all" aria-pressed="false">All 21</button>
+      <button type="button" data-view="Weather" aria-pressed="false">Weather</button>
+      <button type="button" data-view="Not weather" aria-pressed="false">Not weather</button>
+      <button type="button" data-view="myths" aria-pressed="false">Beliefs that fail</button>
+    </div>
+    <p class="tabnote" id="rank-note" aria-live="polite"></p>
+    <div class="legend"><span><i class="sw" style="background:#cfccc6"></i>Normal (without the reason)</span><span><i class="sw" style="background:#f47230"></i>Airplane</span><span><i class="sw" style="background:#257de0"></i>Weather</span><span><i class="sw" style="background:#4a4743"></i>Busy times, holidays, airline type</span></div>
+     <p class="how" id="rank-how"></p>
+    <div id="rank-plot"></div>
+    <p class="readout" id="rank-read" aria-live="polite"></p>
+    <div class="foot"><p class="src">Each rate = late departures ÷ departed flights in the group; grey bar = the comparison group without the reason, coloured bar = flights with it; non-weather reasons use calm days only; hover for the exact groups. Rows sorted by the jump within each group; grey row text marks groups under 1,000 departures. Sources: BTS flight records and linked aircraft records; NOAA LCD v2.</p><div class="dots" id="dots-s-rank" aria-hidden="true"></div></div>
+  </figure></div>
+</div>
+<div class="wide"><div class="col ps">
+    <h3>Some of the worst days had no storm at all</h3>
+    <ul>
+      <li><b class="count" data-num="event|CrowdStrike outage"></b>of departures left late on July 19, 2024, the day of the CrowdStrike software failure (<span data-num="eventn|CrowdStrike outage"></span>), the <span data-num="csrank"></span>worst day in five years. No thunderstorm or snow was reported at any of the four hubs. <a href="https://content.govdelivery.com/accounts/USDHSCISA/bulletins/3a9a578">CISA notice</a></li>
+      <li><b class="count" data-num="event|FAA NOTAM outage"></b>left late on January 11, 2023, when the FAA’s safety-notice system failed (<span data-num="eventn|FAA NOTAM outage"></span>), the <span data-num="notamrank"></span>worst day. <a href="https://www.faa.gov/newsroom/faa-notam-statement">FAA statement</a></li>
+      <li><b class="count" data-num="event|FAA staffing-related flight reductions"></b>of scheduled flights were cancelled on November 7–16, 2025, when the FAA cut flights during the shutdown, against <span data-num="event|Same dates one month earlier (Oct 7-16, 2025)"></span> on the same dates a month earlier. <a href="https://www.faa.gov/newsroom/dot-faa-announce-temporary-10-reduction-flights-40-airports">FAA order</a></li>
+    </ul>
+</div></div>
+</section>
+
+<!-- ============ TAKEAWAY ============ -->
+<section class="takeaway" id="takeaway"><div class="col prose">
+<h2>Fly early, and watch the plane as well as the sky</h2>
+<p>At these four hubs, about one departure in ten left late at 6 a.m., one in three at 7 p.m., and nearly one in two on a summer evening. A clear sky doesn’t protect an evening flight because <b class="count" data-num="prior|19"></b> of 7 p.m. departures use a plane that already flew earlier that day, against <span data-num="prior|6"></span> at 6 a.m. When one of those earlier flights runs late and the schedule leaves little ground time, the delay is handed on.</p>
+<p>For airlines, slack in the afternoon schedule is what keeps one disruption from lasting into the night.</p>
+<h3>What this study can’t see</h3>
+<ul><li>Crew limits, maintenance and gate shortages: airlines report them only as “airline operations.”</li><li>FAA traffic programs, and weather along the route or at destinations outside the four hubs.</li><li>Cause and effect. The comparisons are descriptive, and the reasons overlap with each other and with hour, season and airline.</li></ul>
+<h3>What I would ask next</h3>
+<ol><li>Within the same hub, airline and hour, how much of the turnaround gap survives one model that includes every reason at once?</li><li>Do aircraft type and age, from the FAA registry, explain the planes that are late month after month?</li><li>Do airlines make up departure delays in the air, or do arrivals tell the same story?</li></ol>
+</div></section>
+
+<!-- ============ ABOUT / ARTICLE ============ -->
+<section class="about col" id="about">
+<h2>About this project</h2>
+<div class="facts"><div><b>Data</b>BTS on-time records for four hubs, 2021–2026, linked by tail number to each plane’s previous flight, plus NOAA hourly weather.</div><div><b>Method</b>Every rate is late departures divided by flights that departed. All numbers are recomputed and checked by <code>audit.py</code> in the project folder.</div><div><b>AI use</b>Claude helped gather and prepare the data and helped with code; ChatGPT helped review sources and an earlier version. Citations are in the article.</div></div>
+<details class="article" id="methods"><summary>Read the project article: data, methods, design choices and AI citation</summary>
+<div class="art">
+__ARTICLE__
+<h3>Chart data</h3>
+<details class="data"><summary>Chart 1 · late share by hour and season</summary><div class="table-scroll" id="tbl-hour"></div></details>
+<details class="data"><summary>Chart 2 · reported delay minutes by hour</summary><div class="table-scroll" id="tbl-cause"></div></details>
+<details class="data"><summary>Chart 3 · late share by inbound delay and ground time</summary><div class="table-scroll" id="tbl-grid"></div></details>
+<details class="data"><summary>Chart 4 · every reason and its comparison group</summary><div class="table-scroll" id="tbl-rank"></div></details>
+</div></details>
+</section>
+</main>
+<footer><div class="col">Rushikareddy Gaddam, DSA 5200, CRN 11956. <a href="#top">Back to top</a></div></footer>
+<script type="application/json" id="chart-data">__CHART_DATA__</script>
+<script>
+__CHART_SCRIPT__
+</script>
+</body>
+</html>
